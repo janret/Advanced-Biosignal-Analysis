@@ -1,0 +1,8 @@
+# Two-sample Hotelling's T^2 - 5 kinematic variables
+# Console output of hotellingT2.m on the course gait dataset
+# (Conservative vs TKR-planned). The underlying dataset is not published.
+# ---------------------------------------------------------------------
+Two-sample Hotelling's T^2 (hotellingT2.m)
+Variables: tSTRIDE, tSTANCE, tSWING, tDBLSTANCE, velMEAN
+Conservative (n=46) vs TKR-planned (n=35)
+T^2 = 25.3323 | F = 4.8099 | df = [5, 75] | p = 7.2200e-04

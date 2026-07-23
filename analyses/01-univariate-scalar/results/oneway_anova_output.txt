@@ -1,0 +1,13 @@
+# One-Way ANOVA - Clinical Treatment (Conservative vs TKR-planned)
+# Console output of anova.m on the course gait dataset (n = 81).
+# The underlying dataset is not published in this repository.
+# ---------------------------------------------------------------------
+One-Way ANOVA (anova.m) - Clinical Treatment groups
+Groups: Conservative, TKR-planned
+Variable                  F      p-value
+tSTRIDE             13.7607       0.0004
+tSTANCE             17.1248       0.0001
+tSWING               3.3408       0.0714
+tDBLSTANCE          19.1438       0.0000
+velMEAN             19.0230       0.0000
+Total_Height         1.9981       0.1614
